@@ -1,0 +1,620 @@
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;color:#181818;background:#fff;font-family:'DM Sans',sans-serif}a{text-decoration:none;color:inherit}.utility{height:28px;background:#090909;color:#aaa;padding:0 6%;display:flex;justify-content:space-between;align-items:center;font-size:9px;letter-spacing:1px}.utility span:first-child{color:#f21b25;font-weight:700}.header{height:82px;padding:0 6%;display:flex;align-items:center;justify-content:space-between;background:#111;position:sticky;top:0;z-index:20;border-bottom:3px solid #e50914}.logo{width:190px;height:70px;display:flex;align-items:center;overflow:hidden}.logo img{width:100%;height:100%;object-fit:contain}.nav{display:flex;gap:28px;align-items:center}.nav a{color:#eee;font-size:11px;font-weight:700;text-transform:uppercase;transition:.2s}.nav a:hover{color:#f21b25}.header-contact{color:#fff;border:1px solid #e50914;padding:13px 16px;font-size:10px;font-weight:700}.header-contact b{color:#f21b25;margin-left:12px}.menu-toggle{display:none}.hero{height:610px;position:relative;display:flex;align-items:center;padding:0 7%;overflow:hidden;background:#080808 url('../assets/images/renacar-banner.webp') center/cover no-repeat}.hero:after{content:"";position:absolute;right:4%;top:8%;width:48%;height:84%;border:1px solid #ffffff20;border-radius:50%;transform:rotate(-22deg);box-shadow:0 0 0 28px #ffffff08,0 0 0 60px #e5091410}.hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,5,5,.96) 0%,rgba(5,5,5,.88) 31%,rgba(5,5,5,.25) 66%,rgba(5,5,5,.05) 100%);z-index:1}.hero-copy{position:relative;z-index:2;max-width:620px;color:white}.eyebrow,.section-heading small,.brand-copy>small,.feature-banner small,.contact-strip small{font-size:10px;font-weight:700;letter-spacing:2px;color:#e50914}.eyebrow{display:flex;gap:10px;align-items:center}.eyebrow i{width:25px;height:2px;background:#e50914}.hero h1,.section-heading h2,.brand-copy h2,.feature-banner h2,.contact-strip h2{font-family:'Barlow Condensed',sans-serif;font-size:clamp(58px,7vw,92px);line-height:.91;margin:22px 0;font-weight:800}.hero h1 em,.section-heading h2 em,.brand-copy h2 em,.feature-banner h2 em,.contact-strip h2 em{font-style:normal;color:#ed101b}.hero-copy>p{max-width:470px;color:#c5c5c5;font-size:14px;line-height:1.8;margin-bottom:30px}.btn{display:inline-flex;align-items:center;gap:25px;padding:16px 20px;font-size:10px;font-weight:700;letter-spacing:.5px;transition:.2s}.btn b{font-size:17px}.red{background:#e50914;color:white}.red:hover{background:#b90009;transform:translateY(-2px)}.hero-side{position:absolute;right:6%;bottom:45px;z-index:2;display:flex;flex-direction:column;gap:10px;color:#aaa;font-size:9px;letter-spacing:2px}.hero-side strong{font:700 28px 'Barlow Condensed';color:#fff}.hero-side strong span{color:#e50914;margin:0 8px}.hero-bottom{position:absolute;bottom:25px;left:7%;z-index:2;display:flex;gap:7px}.hero-bottom span{width:22px;height:4px;background:#777}.hero-bottom span:first-child{background:#e50914}.category-wrap,.products,.news{padding:85px 7%}.section-heading{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:34px}.section-heading h2{font-size:52px;margin:10px 0 0}.section-heading>p{max-width:340px;font-size:12px;line-height:1.8;color:#666;margin:0 0 5px}.category-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.category-card{height:250px;padding:18px;background:linear-gradient(145deg,#454545,#101010);color:#fff;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden;border-bottom:3px solid #e50914}.category-card:after{content:"";position:absolute;width:170px;height:170px;border:1px solid #ffffff25;border-radius:50%;right:-35px;top:30px;box-shadow:0 0 0 20px #ffffff08,0 0 0 45px #ffffff05}.category-card span{font-size:8px;letter-spacing:1.5px;color:#ddd;z-index:1}.category-card>div{display:flex;align-items:end;justify-content:space-between;z-index:1}.category-card h3{font:700 27px/.95 'Barlow Condensed';margin:0}.category-card b{font-size:22px;color:#f21b25}.cat-moto{background:linear-gradient(145deg,#6a2225,#171717)}.cat-truck{background:linear-gradient(145deg,#555,#181818)}.cat-care{background:linear-gradient(145deg,#3b3b3b,#111)}.benefits{display:grid;grid-template-columns:repeat(3,1fr);padding:34px 8%;background:#f6f6f6;border-top:1px solid #eee;border-bottom:1px solid #eee}.benefits article{display:flex;gap:18px;align-items:center;padding:5px 25px;border-right:1px solid #ddd}.benefits article:last-child{border:0}.benefit-icon{font-size:30px;color:#e50914}.benefits h3{font:700 22px 'Barlow Condensed';margin:0 0 5px}.benefits p{font-size:10px;color:#666;margin:0}.products{background:#fff}.centered{display:block;text-align:center;max-width:650px;margin:0 auto 38px}.centered>p{margin:14px auto 0}.product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.product{border:1px solid #e8e8e8;background:#fff;transition:.25s}.product:hover{transform:translateY(-5px);box-shadow:0 14px 35px #00000012;border-color:#e50914}.product-visual{height:220px;background:#f1f1f1;position:relative;display:grid;place-items:center;overflow:hidden}.product-visual>span{position:absolute;top:14px;left:14px;font-size:8px;letter-spacing:1px;color:#777}.canister{width:85px;height:145px;background:linear-gradient(90deg,#171717,#4c4c4c 45%,#171717);border-radius:10px 10px 15px 15px;box-shadow:15px 18px 25px #0003;display:flex;align-items:center;justify-content:center;flex-direction:column;color:white;transform:rotate(-5deg);border-top:12px solid #111}.canister b{font:800 30px 'Barlow Condensed';color:#ed101b}.canister small{font-size:7px;letter-spacing:1px}.moto .canister{background:linear-gradient(90deg,#6e090d,#e50914 45%,#61080b)}.heavy .canister{background:linear-gradient(90deg,#242424,#888 45%,#222)}.filter-art{font-size:95px;color:#333;text-shadow:8px 12px 15px #0003}.product-info{padding:18px}.product-info>small,.news-card>small{font-size:8px;color:#e50914;letter-spacing:1.5px;font-weight:700}.product-info h3{font:700 23px 'Barlow Condensed';margin:7px 0}.product-info p,.news-card p{font-size:10px;color:#777;line-height:1.7;min-height:34px}.product-info a,.news-card>a{display:inline-block;margin-top:8px;color:#e50914;font-size:9px;font-weight:700}.disclaimer{text-align:center;font-size:9px;color:#888;margin:25px 0 0}.brand-section{padding:85px 8%;background:#111;color:white;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:8%}.brand-copy h2{font-size:57px}.brand-copy p{font-size:12px;color:#bbb;line-height:1.8;max-width:420px;margin-bottom:25px}.outline{border:1px solid #e50914;color:white}.outline:hover{background:#e50914}.brand-box{height:270px;border:1px solid #444;background:radial-gradient(circle,#333,#171717 70%);display:flex;align-items:center;justify-content:center;flex-direction:column;position:relative}.brand-wheel{width:90px;height:90px;border:8px solid #e50914;border-radius:50%;display:grid;place-items:center;font:800 48px 'Barlow Condensed';color:#fff;margin-bottom:15px}.brand-box strong{text-align:center;font:800 27px/.9 'Barlow Condensed'}.brand-box strong em{font-style:normal;color:#e50914}.brand-box>small{font-size:8px;letter-spacing:2px;color:#999;margin-top:14px}.feature-banner{padding:75px 8%;background:#e50914;color:#fff;display:flex;align-items:center;justify-content:space-between;overflow:hidden;position:relative}.feature-banner small{color:#fff}.feature-banner h2{font-size:60px}.feature-banner h2 em{color:#191919}.feature-banner p{max-width:450px;font-size:12px;line-height:1.8;color:#ffe5e5}.white{background:white;color:#111}.white:hover{background:#eee;transform:translateY(-2px)}.banner-mark{font:800 90px 'Barlow Condensed';color:#ffffff20;letter-spacing:5px}.news{background:#f7f7f7}.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.news-card{background:#fff;padding-bottom:22px}.news-card>small,.news-card h3,.news-card p,.news-card>a{margin-left:20px;margin-right:20px}.news-image{height:190px;background:linear-gradient(135deg,#333,#111);padding:15px;display:flex;align-items:end;color:#fff;font-size:8px;letter-spacing:1.5px;border-bottom:3px solid #e50914}.news-two{background:linear-gradient(135deg,#5b2525,#161616)}.news-three{background:linear-gradient(135deg,#555,#1b1b1b)}.news-card>small{display:block;margin-top:18px}.news-card h3{font:700 24px/1 'Barlow Condensed';margin-top:8px;margin-bottom:8px}.contact-strip{padding:55px 8%;display:flex;align-items:center;justify-content:space-between;gap:30px}.contact-strip h2{font-size:43px;margin:12px 0 0}.footer{background:#090909;color:white;padding:45px 7% 18px}.footer-top{display:flex;align-items:center;justify-content:space-between;gap:30px;padding-bottom:35px}.footer-logo{width:200px}.footer-top>p{font-size:11px;line-height:1.8;color:#aaa;max-width:240px}.footer-links{display:flex;gap:18px;flex-wrap:wrap}.footer-links a{font-size:9px;color:#ccc}.footer-links a:hover{color:#e50914}.footer-bottom{border-top:1px solid #333;padding-top:18px;display:flex;justify-content:space-between;color:#888;font-size:8px;letter-spacing:.5px}
+@media(max-width:900px){.nav{gap:14px}.nav a{font-size:9px}.header-contact{display:none}.category-grid,.product-grid{grid-template-columns:repeat(2,1fr)}.category-card{height:220px}}
+@media(max-width:650px){.utility{padding:0 5%;font-size:7px}.header{height:70px;padding:0 5%}.logo{width:150px;height:60px}.menu-toggle{display:flex;flex-direction:column;gap:5px;background:none;border:0}.menu-toggle span{width:24px;height:2px;background:#e50914}.nav{display:none;position:absolute;top:70px;left:0;right:0;background:#111;padding:15px 6%;flex-direction:column;align-items:stretch;gap:0}.nav.open{display:flex}.nav a{padding:14px 0;border-bottom:1px solid #333;font-size:11px}.hero{height:570px;padding:0 6%}.hero h1{font-size:62px}.hero-copy>p{font-size:12px}.hero-side{right:6%;bottom:65px}.category-wrap,.products,.news{padding:65px 6%}.section-heading{display:block}.section-heading h2{font-size:43px}.section-heading>p{margin-top:14px}.category-grid,.product-grid,.news-grid{grid-template-columns:1fr 1fr;gap:10px}.category-card{height:190px;padding:13px}.category-card h3{font-size:22px}.benefits{grid-template-columns:1fr;padding:20px 6%}.benefits article{border:0;border-bottom:1px solid #ddd;padding:15px 5px}.product-visual{height:170px}.product-info{padding:13px}.product-info h3{font-size:20px}.brand-section{grid-template-columns:1fr;padding:65px 6%;gap:30px}.brand-copy h2{font-size:48px}.brand-box{height:220px}.feature-banner{padding:60px 6%}.feature-banner h2{font-size:47px}.banner-mark{display:none}.contact-strip{padding:45px 6%;display:block}.contact-strip h2{font-size:37px;margin-bottom:25px}.footer{padding:35px 6% 18px}.footer-top{display:block}.footer-top>p{margin:20px 0}.footer-links{gap:14px}.footer-bottom{display:block;line-height:2.2}.news-image{height:140px}.news-card h3{font-size:20px}.news-card p{display:none}}
+
+@media(max-width:650px){.hero{background-position:62% center}.hero-shade{background:linear-gradient(90deg,rgba(5,5,5,.96),rgba(5,5,5,.72))}}
+
+/* Carrusel principal de cuatro banners RENACAR */
+.hero-carousel{height:610px;padding:0;display:block;background:#080808;isolation:isolate}
+.hero-slides,.hero-slide{position:absolute;inset:0;width:100%;height:100%}
+.hero-slide{display:flex;align-items:center;padding:0 7%;background-image:var(--slide-image);background-size:cover;background-position:center;opacity:0;visibility:hidden;transition:opacity .8s ease,visibility .8s ease}
+.hero-slide.active{opacity:1;visibility:visible;z-index:1}
+.hero-slide .hero-shade{background:linear-gradient(90deg,rgba(5,5,5,.96) 0%,rgba(5,5,5,.87) 31%,rgba(5,5,5,.35) 57%,rgba(5,5,5,.06) 100%)}
+.hero-slide .hero-copy{max-width:620px;z-index:2}
+.hero-slide h1{font-family:'Barlow Condensed',sans-serif;font-size:clamp(58px,7vw,88px);line-height:.91;margin:20px 0 10px;font-weight:800;color:#fff}
+.hero-slide h1 em{font-style:normal;color:#ed101b}
+.hero-slide h2{font:700 clamp(18px,2.2vw,28px)/1.1 'Barlow Condensed',sans-serif;color:#fff;margin:0 0 14px}
+.hero-slide .hero-copy>p{max-width:460px;color:#ddd;font-size:13px;line-height:1.7;margin-bottom:24px}
+.slide-index{position:absolute;right:7%;bottom:44px;z-index:2;color:#fff;font:700 13px 'Barlow Condensed';letter-spacing:2px}
+.hero-arrow{position:absolute;z-index:4;top:50%;transform:translateY(-50%);width:44px;height:44px;border:1px solid #ffffff55;border-radius:50%;background:#08080888;color:#fff;font-size:30px;line-height:1;cursor:pointer;transition:.2s}
+.hero-arrow:hover{background:#e50914;border-color:#e50914}
+.hero-arrow.prev{left:22px}.hero-arrow.next{right:22px}
+.hero-controls{position:absolute;z-index:4;bottom:27px;left:50%;transform:translateX(-50%);display:flex;gap:9px}
+.hero-dot{width:10px;height:10px;border:0;border-radius:50%;background:#ffffff9c;padding:0;cursor:pointer;transition:.25s}
+.hero-dot.active{width:28px;border-radius:8px;background:#e50914}
+@media(max-width:650px){
+ .hero-carousel{height:570px}
+ .hero-slide{padding:0 6%;background-position:62% center}
+ .hero-slide .hero-shade{background:linear-gradient(90deg,rgba(5,5,5,.96),rgba(5,5,5,.78) 65%,rgba(5,5,5,.3))}
+ .hero-slide h1{font-size:clamp(48px,12vw,66px)}
+ .hero-slide h2{font-size:19px}
+ .hero-slide .hero-copy>p{font-size:11px;max-width:290px}
+ .hero-arrow{width:34px;height:34px;font-size:24px}
+ .hero-arrow.prev{left:8px}.hero-arrow.next{right:8px}
+ .slide-index{right:6%;bottom:31px;font-size:10px}
+ .hero-controls{bottom:22px}
+}
+@media(prefers-reduced-motion:reduce){.hero-slide{transition:none}}
+
+/* Override final de capas del carrusel */
+.hero-carousel{position:relative;overflow:hidden}
+.hero-carousel .hero-slides{position:absolute;inset:0}
+.hero-carousel .hero-slide{position:absolute;inset:0;background-repeat:no-repeat;background-color:#080808}
+.hero-carousel .hero-slide .hero-shade{pointer-events:none}
+
+/* Imágenes del carrusel: se usa <img> en lugar de variables CSS inline */
+.hero-carousel .hero-slide{background-image:none!important;background-color:#080808;overflow:hidden}
+.hero-carousel .hero-slide .hero-bg{
+ position:absolute;inset:0;width:100%;height:100%;
+ display:block;object-fit:cover;object-position:center;
+ z-index:0;
+}
+.hero-carousel .hero-slide .hero-shade{
+ position:absolute;inset:0;z-index:1;
+ background:linear-gradient(90deg,rgba(5,5,5,.92),rgba(5,5,5,.72) 42%,rgba(5,5,5,.12));
+}
+.hero-carousel .hero-slide .hero-copy{position:relative;z-index:2}
+.hero-carousel .hero-slide .slide-index{z-index:3}
+
+/* Branded catalog slides: Mobil, Castrol and Motul */
+.hero-carousel .hero-slide .hero-bg{object-fit:cover;object-position:center;z-index:0}
+.hero-carousel .hero-slide .hero-shade{background:linear-gradient(90deg,rgba(4,4,5,.92) 0%,rgba(4,4,5,.80) 42%,rgba(4,4,5,.18) 75%,rgba(4,4,5,.04) 100%);z-index:1}
+.hero-carousel .hero-slide .hero-copy{max-width:590px}
+.hero-carousel .hero-slide h1{font-size:clamp(48px,5.8vw,76px)}
+.hero-carousel .hero-slide h2{font-size:25px}
+@media(max-width:650px){
+ .hero-carousel .hero-slide .hero-bg{object-position:62% center}
+ .hero-carousel .hero-slide .hero-shade{background:linear-gradient(90deg,rgba(4,4,5,.94),rgba(4,4,5,.82) 70%,rgba(4,4,5,.38))}
+ .hero-carousel .hero-slide .hero-copy{max-width:80%}
+ .hero-carousel .hero-slide h1{font-size:clamp(42px,10vw,58px)}
+ .hero-carousel .hero-slide h2{font-size:19px}
+}
+
+
+/* CTA del carrusel alineado con el inicio de las líneas del banner */
+.hero-carousel .hero-slide{padding-left:4.7%;padding-right:7%}
+.hero-carousel .hero-copy{display:flex;flex-direction:column;align-items:flex-start}
+.hero-actions{
+    display:flex;
+    align-items:center;
+    justify-content:flex-start;
+    gap:15px;
+    margin-top:25px;
+    margin-left:0;
+    width:100%;
+}
+.hero-actions .btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:15px;
+    margin:0;
+}
+@media(max-width:650px){
+    .hero-carousel .hero-slide{padding-left:6%;padding-right:6%}
+    .hero-actions{margin-top:20px}
+}
+
+
+/* Ubicar el CTA sobre la franja roja inferior del arte del banner */
+.hero-carousel .hero-slide .hero-copy{
+    position: static;
+}
+.hero-carousel .hero-slide .hero-actions{
+    position: absolute;
+    left: 7%;
+    top: 70%;
+    transform: translateY(-50%);
+    z-index: 5;
+    width: auto;
+    margin: 0;
+}
+.hero-carousel .hero-slide .hero-actions .btn{
+    min-width: 190px;
+}
+@media(max-width:650px){
+    .hero-carousel .hero-slide .hero-actions{
+        left: 6%;
+        top: 70%;
+    }
+    .hero-carousel .hero-slide .hero-actions .btn{
+        min-width: 160px;
+        padding: 13px 15px;
+        font-size: 9px;
+    }
+}
+
+
+/* Ajuste visual final: botón compacto integrado con la franja roja del banner */
+.hero-carousel .hero-slide .hero-actions{
+    position:absolute;
+    left:7%;
+    top:70%;
+    transform:translateY(-50%);
+    z-index:5;
+    width:auto;
+    margin:0;
+    padding:0;
+}
+.hero-carousel .hero-slide .hero-actions .btn{
+    min-width:0;
+    min-height:36px;
+    height:36px;
+    padding:0 17px;
+    gap:12px;
+    border:1px solid #ff343c;
+    border-radius:2px;
+    background:#e50914;
+    color:#fff;
+    font-size:9px;
+    line-height:1;
+    letter-spacing:.45px;
+    box-shadow:0 3px 10px rgba(0,0,0,.22);
+}
+.hero-carousel .hero-slide .hero-actions .btn b{
+    font-size:15px;
+    line-height:1;
+}
+@media(max-width:650px){
+    .hero-carousel .hero-slide .hero-actions{
+        left:6%;
+        top:70%;
+    }
+    .hero-carousel .hero-slide .hero-actions .btn{
+        height:34px;
+        min-height:34px;
+        padding:0 13px;
+        font-size:8px;
+    }
+}
+
+
+/* Botón único y fijo para las cuatro imágenes del carrusel */
+.hero-carousel .hero-fixed-action {
+    position: absolute;
+    top: 24px;
+    right: 6%;
+    z-index: 10;
+}
+.hero-carousel .hero-fixed-action .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    min-width: 0;
+    height: 38px;
+    padding: 0 20px;
+    border: 1px solid #ff343c;
+    border-radius: 3px;
+    background: #e50914;
+    color: #fff;
+    font-size: 10px;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: .5px;
+    text-decoration: none;
+    box-shadow: 0 3px 10px rgba(0,0,0,.25);
+    transition: background .25s ease, color .25s ease, transform .25s ease;
+}
+.hero-carousel .hero-fixed-action .btn b {
+    font-size: 16px;
+    line-height: 1;
+}
+.hero-carousel .hero-fixed-action .btn:hover {
+    background: #fff;
+    color: #e50914;
+    transform: translateY(-2px);
+}
+@media (max-width: 650px) {
+    .hero-carousel .hero-fixed-action {
+        top: 15px;
+        right: 15px;
+    }
+    .hero-carousel .hero-fixed-action .btn {
+        height: 34px;
+        padding: 0 12px;
+        gap: 8px;
+        font-size: 9px;
+    }
+}
+
+
+/* Posición UX final: botón fijo en la zona inferior izquierda del banner */
+.hero-carousel .hero-fixed-action {
+    position: absolute;
+    top: 78%;
+    left: 7%;
+    right: auto;
+    bottom: auto;
+    transform: translateY(-50%);
+    z-index: 10;
+    width: auto;
+    margin: 0;
+}
+.hero-carousel .hero-fixed-action .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    min-width: 160px;
+    height: 40px;
+    padding: 0 18px;
+    border: 1px solid #ff343c;
+    border-radius: 3px;
+    background: #e50914;
+    color: #fff;
+    font-size: 10px;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: .5px;
+    text-decoration: none;
+    box-shadow: 0 3px 10px rgba(0,0,0,.25);
+    transition: background .25s ease, color .25s ease, transform .25s ease;
+}
+.hero-carousel .hero-fixed-action .btn:hover {
+    background: #fff;
+    color: #e50914;
+    transform: translateY(-2px);
+}
+@media (max-width: 650px) {
+    .hero-carousel .hero-fixed-action {
+        top: 76%;
+        left: 6%;
+        right: auto;
+        transform: translateY(-50%);
+    }
+    .hero-carousel .hero-fixed-action .btn {
+        min-width: 140px;
+        height: 36px;
+        padding: 0 13px;
+        font-size: 9px;
+    }
+}
+
+
+/* HEADER RENACAR — jerarquía visual inspirada en la referencia */
+.utility{
+ min-height:46px;height:auto;padding:0 3.8%;display:flex;align-items:center;
+ justify-content:space-between;background:#080808;color:#f4f4f4;
+ border-bottom:1px solid #242424;font-size:12px;letter-spacing:0;
+}
+.utility-contact{display:flex;align-items:center;gap:34px;flex-wrap:wrap}
+.utility-contact span,.utility-contact a{display:flex;align-items:center;gap:10px;color:#eee;font-weight:600}
+.utility-icon{color:#fff;font-size:15px}
+.utility-social{display:flex;align-items:center;gap:22px}
+.utility-social a{color:#fff;font-size:21px;font-weight:700;line-height:1}
+.header{
+ height:112px;padding:0 3.8%;display:flex;align-items:center;gap:28px;
+ justify-content:space-between;background:#050505;position:sticky;top:0;
+ z-index:30;border-bottom:2px solid #e50914;
+}
+.header .logo{flex:0 0 285px;width:285px;height:100px}
+.header .logo img{object-fit:contain}
+.header .nav{display:flex;align-items:center;justify-content:center;gap:clamp(13px,1.8vw,30px);flex:1}
+.header .nav>a,.nav-dropdown-trigger{
+ display:inline-flex;align-items:center;gap:7px;color:#f5f5f5;
+ font-size:13px;font-weight:700;text-transform:none;white-space:nowrap;
+ padding:13px 2px;transition:.2s;
+}
+.header .nav>a:hover,.nav-dropdown-trigger:hover{color:#fff}
+.header .nav .nav-home{background:#e50914;padding:13px 21px;border-radius:12px}
+.nav-dropdown{position:relative}
+.nav-dropdown-trigger span{font-size:17px;color:#fff}
+.nav-dropdown-menu{
+ display:none;position:absolute;top:100%;left:0;min-width:220px;padding:9px;
+ background:#111;border:1px solid #292929;border-top:2px solid #e50914;
+ box-shadow:0 12px 28px #0008;border-radius:0 0 8px 8px;
+}
+.nav-dropdown:hover .nav-dropdown-menu,.nav-dropdown:focus-within .nav-dropdown-menu{display:grid}
+.nav-dropdown-menu a{padding:11px 12px;color:#eee;font-size:12px;border-radius:4px}
+.nav-dropdown-menu a:hover{background:#e50914;color:#fff}
+.header .header-contact{
+ display:inline-flex;align-items:center;justify-content:center;gap:10px;
+ flex:0 0 auto;background:#e50914;color:#fff;border:0;border-radius:28px;
+ padding:16px 22px;font-size:12px;font-weight:800;white-space:nowrap;
+}
+.header .header-contact span{font-size:15px}
+.header .header-contact b{display:none}
+.header .menu-toggle{display:none}
+
+/* CATÁLOGO RÁPIDO — cuatro tarjetas claras debajo del banner */
+.category-wrap{padding:28px 2.5% 34px;background:#fff}
+.category-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.category-card{
+ height:145px;padding:12px 16px;display:flex;flex-direction:row;
+ align-items:center;justify-content:space-between;gap:10px;
+ background:#f7f7f7;color:#101010;border:1px solid #ededed;
+ border-radius:12px;box-shadow:0 4px 15px rgba(0,0,0,.055);
+ transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.category-card:after{display:none}
+.category-card img{
+ width:42%;height:112px;object-fit:contain;flex:0 0 42%;
+ mix-blend-mode:multiply;
+}
+.category-card strong{
+ flex:1;font-family:'DM Sans',sans-serif;font-size:clamp(14px,1.25vw,20px);
+ line-height:1.2;font-weight:800;color:#111;
+}
+.category-card b{font-size:32px;line-height:1;color:#d71920;flex:0 0 auto}
+.category-card:hover{
+ transform:translateY(-4px);box-shadow:0 10px 24px rgba(0,0,0,.11);
+ border-color:#e7b5b7;
+}
+.cat-moto,.cat-truck,.cat-care{background:#f7f7f7}
+
+/* Ajustes de navegación y tarjetas en pantallas medianas y móviles */
+@media(max-width:1150px){
+ .header{gap:16px;padding:0 3%}
+ .header .logo{flex-basis:220px;width:220px}
+ .header .nav{gap:13px}
+ .header .nav>a,.nav-dropdown-trigger{font-size:11px}
+ .header .header-contact{padding:13px 15px;font-size:10px}
+ .category-card{padding:10px}
+ .category-card img{width:38%;flex-basis:38%}
+}
+@media(max-width:850px){
+ .utility{padding:8px 4%;gap:10px}
+ .utility-contact{gap:12px 20px}
+ .utility-social{gap:12px}
+ .header{height:86px;padding:0 5%}
+ .header .logo{flex-basis:205px;width:205px;height:78px}
+ .header .menu-toggle{
+  display:flex;flex-direction:column;justify-content:center;gap:5px;
+  width:42px;height:42px;border:1px solid #444;border-radius:6px;
+  background:#111;padding:9px;cursor:pointer;
+ }
+ .header .menu-toggle span{height:2px;width:100%;background:#fff;display:block}
+ .header .nav{
+  display:none;position:absolute;top:100%;left:0;right:0;padding:14px 5% 22px;
+  background:#090909;border-top:1px solid #333;box-shadow:0 14px 24px #0008;
+  align-items:stretch;flex-direction:column;gap:4px;
+ }
+ .header .nav.open{display:flex}
+ .header .nav>a,.nav-dropdown-trigger{padding:12px 10px;font-size:13px}
+ .header .nav .nav-home{border-radius:6px}
+ .nav-dropdown-menu{position:static;box-shadow:none;border-radius:5px;margin:0 0 5px 12px}
+ .nav-dropdown:hover .nav-dropdown-menu{display:grid}
+ .header .header-contact{margin-left:auto;padding:12px 14px}
+ .category-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:520px){
+ .utility{align-items:flex-start;flex-direction:column;padding:9px 5%;font-size:10px}
+ .utility-contact{display:grid;gap:6px}
+ .utility-social{display:none}
+ .header{height:76px;gap:8px}
+ .header .logo{flex-basis:150px;width:150px;height:66px}
+ .header .header-contact{font-size:0;padding:12px 13px}
+ .header .header-contact span{font-size:17px}
+ .header .menu-toggle{width:38px;height:38px}
+ .category-wrap{padding:18px 4% 24px}
+ .category-grid{grid-template-columns:1fr;gap:10px}
+ .category-card{height:112px;padding:8px 14px}
+ .category-card img{height:94px;width:35%;flex-basis:35%}
+ .category-card strong{font-size:16px}
+}
+.anchor-offset{position:absolute;top:-120px}
+
+
+/* RENACAR · refinamiento UX/UI nivel comercial premium */
+:root{--brand-red:#e50914;--ink:#111;--muted:#686868;--surface:#f5f5f5}
+html{scroll-padding-top:104px}
+body{font-size:14px;-webkit-font-smoothing:antialiased}
+.skip-link{position:fixed;left:14px;top:-60px;z-index:1000;background:#fff;color:#111;padding:12px 16px;border-radius:4px;font-weight:800;box-shadow:0 5px 25px #0003}
+.skip-link:focus{top:12px}
+:focus-visible{outline:3px solid #ff3943;outline-offset:3px}
+.header{box-shadow:0 8px 25px #00000016}
+.nav{gap:clamp(12px,1.65vw,26px)}
+.nav a[aria-current="page"]{color:#fff}
+.nav a[aria-current="page"]:after{content:"";display:block;height:2px;background:var(--brand-red);margin-top:5px}
+.header-contact{display:inline-flex;align-items:center;gap:10px;border-radius:3px;transition:background .25s,transform .25s}
+.header-contact:hover{background:var(--brand-red);transform:translateY(-2px)}
+.category-wrap{padding-top:64px;padding-bottom:64px}
+.category-grid{gap:16px}
+.category-card{height:230px;border-radius:7px;border:1px solid #e8e8e8;border-bottom:3px solid var(--brand-red);background:#171717;display:grid;grid-template-columns:42% 1fr;grid-template-rows:1fr auto auto;align-items:center;gap:4px 14px;padding:17px;transition:transform .3s,box-shadow .3s,border-color .3s}
+.category-card img{grid-row:1/4;width:100%;height:100%;max-height:180px;object-fit:contain;z-index:1;transition:transform .45s cubic-bezier(.2,.7,.2,1);filter:drop-shadow(0 10px 14px #0005)}
+.category-card strong{align-self:end;font:800 clamp(20px,2vw,27px)/.95 'Barlow Condensed';z-index:1}
+.category-card span{align-self:start;font-size:10px;letter-spacing:.3px;color:#c8c8c8;z-index:1}
+.category-card b{grid-column:2;grid-row:3;justify-self:end;align-self:end}
+.category-card:hover{transform:translateY(-7px);box-shadow:0 18px 38px #0002;border-color:#e50914}
+.category-card:hover img{transform:scale(1.08) translateY(-3px)}
+.benefits{gap:15px}
+.benefits article{padding:12px 25px}
+.benefits p{font-size:11px;line-height:1.6}
+.products{padding-top:78px;padding-bottom:78px}
+.product-grid{gap:20px}
+.product{border-radius:7px;overflow:hidden;box-shadow:0 5px 18px #00000008}
+.product:hover{transform:translateY(-7px);box-shadow:0 18px 38px #00000014}
+.product-photo{display:block;height:225px;background:#f1f1f1}
+.product-photo img{width:100%;height:100%;object-fit:cover;transition:transform .55s cubic-bezier(.2,.7,.2,1),filter .4s}
+.product-photo:hover img,.product:hover .product-photo img{transform:scale(1.055)}
+.product-photo:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0007,transparent 58%);pointer-events:none}
+.product-photo .visual-label{z-index:1;left:15px;top:auto;bottom:14px;color:white;font-weight:800;letter-spacing:1.3px}
+.product-info{padding:20px}
+.product-info h3{font-size:25px}
+.product-info p{font-size:11px;line-height:1.7;min-height:55px}
+.product-info a{font-size:10px;display:inline-flex;align-items:center;gap:9px}
+.product-info a:hover{gap:15px}
+.disclaimer{font-size:10px;line-height:1.6}
+.brand-box{padding:30px;gap:20px;border-radius:8px}
+.brand-box-heading{font-size:10px;font-weight:800;letter-spacing:2px;color:#aaa;text-align:center}
+.brand-pills{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.brand-pills span{border:1px solid #555;border-radius:4px;padding:13px 18px;color:#fff;font:800 18px 'Barlow Condensed';letter-spacing:1px}
+.brand-pills span:nth-child(2){border-color:#d71920}
+.brand-box p{max-width:350px;text-align:center;color:#aaa;font-size:11px;line-height:1.7;margin:0}
+.news-card{border-radius:7px;overflow:hidden;box-shadow:0 5px 20px #00000008;transition:transform .3s,box-shadow .3s}
+.news-card:hover{transform:translateY(-5px);box-shadow:0 16px 35px #00000012}
+.news-card p{font-size:11px;line-height:1.7}
+.contact-strip{background:#f7f7f7}
+.contact-strip p{color:#666;font-size:12px;line-height:1.7;max-width:540px}
+.footer{padding-top:52px}
+.footer-links a{font-size:10px}
+.hero-pause{position:absolute;z-index:5;right:7%;bottom:23px;width:28px;height:28px;border:1px solid #ffffff66;border-radius:50%;background:#1119;color:#fff;font-size:12px;cursor:pointer}
+.hero-pause:hover{background:var(--brand-red)}
+.hero-controls{left:50%;transform:translateX(-50%)}
+.hero-dot:focus-visible,.hero-arrow:focus-visible,.hero-pause:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.reveal-ready .reveal{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s cubic-bezier(.2,.7,.2,1)}
+.reveal-ready .reveal.is-visible{opacity:1;transform:translateY(0)}
+@media(max-width:1100px){
+ .header{padding-left:4%;padding-right:4%}
+ .nav{gap:11px}
+ .nav a{font-size:9px}
+ .header-contact{padding:11px 10px;font-size:9px}
+ .category-card{height:210px;padding:13px;gap:4px 10px}
+}
+@media(max-width:900px){
+ .header{height:76px}
+ .logo{width:165px}
+ .nav{gap:8px}
+ .nav a{font-size:8px}
+ .category-card{grid-template-columns:38% 1fr}
+ .category-card strong{font-size:21px}
+}
+@media(max-width:650px){
+ html{scroll-padding-top:78px}
+ .utility{height:auto;min-height:30px;padding:6px 5%;gap:8px}
+ .utility-contact{display:flex;gap:8px;flex-wrap:wrap}
+ .utility-contact a{display:none}
+ .utility-social{display:none}
+ .header{height:70px}
+ .menu-toggle{width:42px;height:42px;justify-content:center;align-items:center;border:1px solid #555;border-radius:4px}
+ .menu-toggle:focus-visible{outline-offset:4px}
+ .nav{top:70px;box-shadow:0 15px 25px #0003;max-height:calc(100vh - 100px);overflow:auto}
+ .nav-dropdown-menu{display:none}
+ .nav-dropdown:focus-within .nav-dropdown-menu,.nav-dropdown:hover .nav-dropdown-menu{display:grid}
+ .nav-dropdown-menu a{font-size:11px;padding:10px 12px}
+ .category-wrap,.products,.news{padding:52px 5%}
+ .category-grid{gap:10px}
+ .category-card{height:130px;grid-template-columns:35% 1fr;grid-template-rows:1fr auto auto;padding:9px;border-radius:5px;gap:3px 8px}
+ .category-card img{max-height:108px}
+ .category-card strong{font-size:18px}
+ .category-card span{font-size:8px}
+ .category-card b{font-size:22px}
+ .benefits{gap:0}
+ .benefits article{padding:14px 5px}
+ .products .product-grid{gap:12px}
+ .product-photo{height:150px}
+ .product-info{padding:13px}
+ .product-info h3{font-size:20px}
+ .product-info p{font-size:10px;min-height:65px}
+ .product-info a{font-size:9px}
+ .brand-box{height:auto;min-height:220px;padding:22px 12px}
+ .brand-pills{gap:7px}
+ .brand-pills span{font-size:15px;padding:10px 12px}
+ .hero-pause{right:5%;bottom:18px}
+ .hero-controls{left:50%;bottom:24px}
+ .contact-strip p{font-size:11px}
+}
+@media(max-width:390px){
+ .category-card{height:116px;grid-template-rows:1fr auto auto;padding:7px;gap:2px 5px}
+ .category-card strong{font-size:16px}
+ .category-card span{font-size:7px}
+ .product-grid{grid-template-columns:1fr 1fr}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ .reveal-ready .reveal{opacity:1;transform:none;transition:none}
+ .category-card,.category-card img,.product,.product-photo img,.news-card{transition:none}
+}
+
+/* RENACAR cinematic carousel motion - homepage */
+@keyframes renacarKenBurns{0%{transform:scale(1.02) translate3d(0,0,0)}100%{transform:scale(1.14) translate3d(-1.2%, -0.6%,0)}}
+@keyframes renacarCopyIn{0%{opacity:0;transform:translate3d(0,28px,0);filter:blur(5px)}100%{opacity:1;transform:translate3d(0,0,0);filter:blur(0)}}
+@keyframes renacarLightSweep{0%{transform:translateX(-120%) skewX(-14deg);opacity:0}18%{opacity:.16}55%{opacity:.06}100%{transform:translateX(140%) skewX(-14deg);opacity:0}}
+@keyframes renacarProgress{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.hero-carousel .hero-slide{isolation:isolate}
+.hero-carousel .hero-slide::before{content:"";position:absolute;z-index:1;top:-20%;bottom:-20%;left:0;width:22%;pointer-events:none;background:linear-gradient(90deg,transparent,#ffffff22,transparent);transform:translateX(-120%) skewX(-14deg);opacity:0}
+.hero-carousel .hero-slide.active::before{animation:renacarLightSweep 6s ease-in-out both}
+.hero-carousel .hero-slide.active .hero-bg{animation:renacarKenBurns 6s cubic-bezier(.18,.62,.28,1) both}
+.hero-carousel .hero-slide.active .hero-copy>*{animation:renacarCopyIn .72s cubic-bezier(.2,.75,.25,1) both}
+.hero-carousel .hero-slide.active .hero-copy>*:nth-child(1){animation-delay:.12s}
+.hero-carousel .hero-slide.active .hero-copy>*:nth-child(2){animation-delay:.24s}
+.hero-carousel .hero-slide.active .hero-copy>*:nth-child(3){animation-delay:.36s}
+.hero-carousel .hero-slide.active .hero-copy>*:nth-child(4){animation-delay:.48s}
+.hero-carousel .hero-slide.active .hero-copy>*:nth-child(5){animation-delay:.60s}
+.hero-carousel .hero-slide::after{content:"";position:absolute;z-index:3;left:0;bottom:0;width:100%;height:3px;background:#ffffff20;transform-origin:left}
+.hero-carousel .hero-slide.active::after{background:#e50914;animation:renacarProgress 6s linear both}
+@media(prefers-reduced-motion:reduce){.hero-carousel .hero-slide.active::before,.hero-carousel .hero-slide.active .hero-bg,.hero-carousel .hero-slide.active .hero-copy>*,.hero-carousel .hero-slide.active::after{animation:none!important}}
+
+
+/* Carrusel principal: misma experiencia visual que el carrusel de motocicletas */
+.hero-carousel{display:block;position:relative;min-height:500px;height:500px;padding:0;overflow:hidden;background:#080808;isolation:isolate}
+.hero-carousel .hero-slides{position:relative;inset:auto;width:100%;height:100%;min-height:500px}
+.hero-carousel .hero-slide{position:absolute;inset:0;display:flex;align-items:center;overflow:hidden;padding:70px 7%;opacity:0;visibility:hidden;z-index:0;transition:opacity .7s ease,visibility .7s ease}
+.hero-carousel .hero-slide.active{position:absolute;inset:0;opacity:1;visibility:visible;z-index:1}
+.hero-carousel .hero-bg{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:center 48%;transform:scale(1.025);transition:transform 6s ease}
+.hero-carousel .hero-slide.active .hero-bg{transform:scale(1.08)}
+.hero-carousel .hero-slide .hero-shade{position:absolute;inset:0;z-index:0;pointer-events:none;background:linear-gradient(90deg,rgba(3,3,3,.94) 0%,rgba(3,3,3,.78) 43%,rgba(3,3,3,.12) 100%)}
+.hero-carousel .hero-copy{position:relative;z-index:1;max-width:620px}
+.hero-carousel .slide-index{position:absolute;right:7%;bottom:34px;z-index:2;color:#fff;font:700 13px 'Barlow Condensed',sans-serif;letter-spacing:2px}
+.hero-carousel .hero-fixed-action{position:absolute;left:7%;bottom:26px;z-index:3}
+.hero-carousel .hero-controls{position:absolute;z-index:5;right:7%;bottom:22px;left:auto;top:auto;transform:none;display:flex;align-items:center;gap:12px}
+.hero-carousel .hero-arrow,.hero-carousel .hero-pause{position:static;top:auto;transform:none;width:35px;height:35px;border:1px solid #ffffff70;border-radius:50%;background:#1119;color:#fff;font-size:23px;line-height:1;cursor:pointer;transition:background .2s,border-color .2s}
+.hero-carousel .hero-pause{font-size:13px}
+.hero-carousel .hero-arrow:hover,.hero-carousel .hero-pause:hover{background:#e50914;border-color:#e50914}
+.hero-carousel .hero-dots{display:flex;align-items:center;gap:7px}
+.hero-carousel .hero-dot{width:8px;height:8px;padding:0;border:0;border-radius:10px;background:#ffffff80;cursor:pointer;transition:width .25s,background .25s}
+.hero-carousel .hero-dot.active{width:25px;border-radius:10px;background:#ed101b}
+.hero-carousel .hero-dot:focus-visible,.hero-carousel .hero-arrow:focus-visible,.hero-carousel .hero-pause:focus-visible{outline:2px solid #fff;outline-offset:3px}
+@media(max-width:650px){
+ .hero-carousel{height:440px;min-height:440px}
+ .hero-carousel .hero-slides{min-height:440px}
+ .hero-carousel .hero-slide{min-height:440px;padding:48px 6% 75px}
+ .hero-carousel .hero-bg{object-position:center 48%}
+ .hero-carousel .hero-slide .hero-shade{background:linear-gradient(90deg,rgba(3,3,3,.94) 0%,rgba(3,3,3,.78) 58%,rgba(3,3,3,.25) 100%)}
+ .hero-carousel .hero-controls{right:6%;bottom:17px;gap:8px}
+ .hero-carousel .hero-arrow,.hero-carousel .hero-pause{width:32px;height:32px}
+ .hero-carousel .hero-fixed-action{left:6%;bottom:18px}
+ .hero-carousel .slide-index{display:none}
+}
+@media(prefers-reduced-motion:reduce){
+ .hero-carousel .hero-slide,.hero-carousel .hero-bg,.hero-carousel .hero-arrow,.hero-carousel .hero-pause,.hero-carousel .hero-dot{transition:none!important}
+ .hero-carousel .hero-slide.active .hero-bg{transform:none}
+}
+
+
+/* Sección de marcas RENACAR: carrusel continuo de marcas */
+.brand-showcase{height:auto;min-height:270px;padding:28px 0;gap:22px;overflow:hidden;background:radial-gradient(ellipse at center,#303030 0%,#171717 72%)}
+.brand-showcase .brand-box-heading,.brand-showcase>p{padding:0 28px}
+.brand-marquee{width:100%;overflow:hidden;position:relative;mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.brand-track{display:flex;width:max-content;animation:renacarBrandScroll 34s linear infinite}
+.brand-pills{display:flex;flex-wrap:nowrap;align-items:center;gap:14px;padding:4px 7px}
+.brand-pills span{display:flex;align-items:center;justify-content:center;min-width:126px;height:74px;padding:12px 18px;border:1px solid #e8e8e8;border-radius:7px;background:#fff;color:#171717;font:800 24px 'Barlow Condensed',sans-serif;letter-spacing:.4px;white-space:nowrap;box-shadow:0 7px 18px #0002;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.brand-pills span:nth-child(3n+1){color:#d71920}
+.brand-pills span:hover{transform:translateY(-5px) scale(1.04);border-color:#e50914;box-shadow:0 12px 25px #e5091425}
+.brand-showcase>p{max-width:520px;text-align:center;color:#aaa;font-size:10px;line-height:1.7;margin:0}
+.brand-showcase:hover .brand-track{animation-play-state:paused}
+@keyframes renacarBrandScroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(max-width:650px){.brand-showcase{min-height:230px;padding:22px 0}.brand-pills{gap:9px}.brand-pills span{min-width:105px;height:62px;font-size:21px;padding:10px 13px}.brand-track{animation-duration:28s}}
+@media(prefers-reduced-motion:reduce){.brand-track{animation:none}.brand-marquee{mask-image:none}}
+
+
+/* Footer RENACAR: acabado animado compartido en todas las páginas */
+.footer,.site-footer{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(115deg,#080808 0%,#151515 48%,#090909 100%);border-top:1px solid #292929}
+.footer::before,.site-footer::before{content:"";position:absolute;z-index:-1;top:0;left:-35%;width:35%;height:3px;background:linear-gradient(90deg,transparent,#e50914,#ff6870,transparent);box-shadow:0 0 18px #e5091488;animation:renacarFooterBeam 7s ease-in-out infinite}
+.footer::after,.site-footer::after{content:"";position:absolute;z-index:-1;right:-100px;bottom:-170px;width:360px;height:360px;border:1px solid #e509142b;border-radius:50%;box-shadow:0 0 0 25px #e5091408,0 0 0 55px #ffffff05;animation:renacarFooterOrbit 18s linear infinite}
+.footer-top,.footer-bottom,.site-footer>*{position:relative;z-index:1}
+.footer-top{animation:renacarFooterRise .8s both}
+.footer-links a,.site-footer>a{position:relative;transition:color .25s ease,transform .25s ease}
+.footer-links a::after,.site-footer>a::after{content:"";position:absolute;left:0;right:100%;bottom:-6px;height:2px;background:#e50914;transition:right .25s ease}
+.footer-links a:hover,.site-footer>a:hover{color:#fff;transform:translateY(-2px)}
+.footer-links a:hover::after,.site-footer>a:hover::after{right:0}
+.footer-logo img{transition:filter .3s ease,transform .3s ease}
+.footer-logo:hover img{filter:drop-shadow(0 0 10px #e5091470);transform:scale(1.035)}
+.footer-bottom{animation:renacarFooterRise 1s .12s both}
+.site-footer{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:30px 7%;color:#aaa;font-size:11px}
+.site-footer>a:first-child{font:800 26px 'Barlow Condensed',sans-serif;letter-spacing:1.5px;color:#fff}
+.site-footer>a:first-child::first-letter{color:#e50914}
+.site-footer>a:last-child{color:#e50914;font-weight:700}
+.site-footer span{line-height:1.7}
+@keyframes renacarFooterBeam{0%{left:-35%;opacity:0}12%{opacity:1}75%{opacity:1}100%{left:100%;opacity:0}}
+@keyframes renacarFooterOrbit{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+@keyframes renacarFooterRise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:650px){.site-footer{padding:30px 6%;align-items:flex-start;flex-direction:column;gap:12px}.site-footer::after{width:230px;height:230px;right:-100px;bottom:-130px}}
+@media(prefers-reduced-motion:reduce){.footer::before,.site-footer::before,.footer::after,.site-footer::after,.footer-top,.footer-bottom{animation:none!important}.footer-links a,.site-footer>a,.footer-logo img{transition:none!important}}
+
+.footer-credit{color:#888;font-size:8px;letter-spacing:.5px}.footer-credit a{color:#e50914;font-weight:700;transition:color .2s ease}.footer-credit a:hover{color:#fff}
+@media(max-width:650px){.footer-credit{display:block;margin-top:8px}}
+
+/* ACTUALIDAD RENACAR: tarjetas editoriales y animación sutil */
+.news{position:relative;overflow:hidden}.news:before{content:"";position:absolute;width:340px;height:340px;border:1px solid #e5091412;border-radius:50%;right:-150px;top:15px;box-shadow:0 0 0 35px #e5091408,0 0 0 70px #e5091405;pointer-events:none}.news-grid{position:relative;z-index:1}.news-card{border:1px solid #e9e9e9;border-radius:8px;overflow:hidden;box-shadow:0 8px 25px #00000008;transition:transform .35s ease,box-shadow .35s ease,border-color .35s ease}.news-card:hover{transform:translateY(-8px);box-shadow:0 20px 42px #00000016;border-color:#e50914}.news-image{height:220px;position:relative;isolation:isolate;padding:16px;display:flex;align-items:flex-end;justify-content:space-between;overflow:hidden;background:#171717}.news-image:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#00000008 20%,#000000a8 100%);z-index:-1}.news-image img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .65s cubic-bezier(.2,.7,.2,1)}.news-card:hover .news-image img{transform:scale(1.07)}.news-image .news-tag{font-size:8px;letter-spacing:1.4px;font-weight:800;color:#fff;background:#e50914;padding:8px 10px;border-radius:2px}.news-image>b{font:700 38px 'Barlow Condensed';color:#ffffffb5}.news-content{padding:20px 21px 23px}.news-content>small{font-size:8px;letter-spacing:1.6px;color:#e50914;font-weight:800}.news-content h3{font:700 26px/1.03 'Barlow Condensed';margin:10px 0}.news-content p{font-size:11px;line-height:1.75;color:#6d6d6d;min-height:58px;margin:0}.news-content>a{display:inline-flex;align-items:center;gap:12px;margin-top:16px;color:#e50914;font-size:9px;font-weight:800;letter-spacing:.4px}.news-content>a b{font-size:15px;transition:transform .25s}.news-content>a:hover b{transform:translate(3px,-3px)}.news-note{position:relative;z-index:1;text-align:center;color:#888;font-size:9px;margin:25px 0 0}@media(max-width:650px){.news-image{height:155px}.news-content{padding:15px}.news-content h3{font-size:21px}.news-content p{min-height:0}.news-grid{align-items:stretch}}@media(prefers-reduced-motion:reduce){.news-card,.news-image img,.news-content>a b{transition:none!important}.news-card:hover{transform:none}}
